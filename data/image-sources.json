@@ -1,0 +1,27 @@
+{
+  "_note": "Public Unsplash image URLs used directly in the app (hotlinked, no local copies). The IDs were taken from Unsplash search result pages on 2026-12-17. Rendering of each URL was NOT tested from the build environment, so open the site and check every image before submission. Unsplash photos are free to use under the Unsplash License, and crediting photographers is appreciated: look up each photo ID on unsplash.com and add names below before the final submission.",
+  "images": [
+    { "url": "https://images.unsplash.com/photo-1625398407796-82650a8c135f", "alt": "Traditional South Indian meal on a banana leaf", "usedFor": ["Landing hero", "Mini Thali"] },
+    { "url": "https://images.unsplash.com/photo-1668236543090-82eba5ee5976", "alt": "Crispy dosa with potato masala, sambar and chutneys", "usedFor": ["Masala Dosa", "AI Meals header"] },
+    { "url": "https://images.unsplash.com/photo-1694849789325-914b71ab4075", "alt": "Crispy dosa with coconut chutney and sambar on a banana leaf", "usedFor": ["Mysore Masala Dosa"] },
+    { "url": "https://images.unsplash.com/photo-1787024231387-edccb8c44700", "alt": "Idli, vada and chutney on a banana leaf", "usedFor": ["Idli Vada Plate"] },
+    { "url": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a", "alt": "White bowl of rice and meat", "usedFor": ["Veg Dum Biryani"] },
+    { "url": "https://images.unsplash.com/photo-1782541370275-6761522e39d1", "alt": "Hands serving chicken biryani with lemon", "usedFor": ["Chicken Biryani Regular"] },
+    { "url": "https://images.unsplash.com/photo-1589302168068-964664d93dc0", "alt": "Cooked food on a white ceramic plate", "usedFor": ["Egg Biryani"] },
+    { "url": "https://images.unsplash.com/photo-1767114915989-c6ab3c8fc42e", "alt": "Three bowls of Indian food with rice and spices", "usedFor": ["Full Thali", "Tiffin"] },
+    { "url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe", "alt": "Cooked food in a stainless steel bowl", "usedFor": ["Dal Rice Combo", "Tiffin"] },
+    { "url": "https://images.unsplash.com/photo-1772730064951-89b427965dbc", "alt": "Creamy chicken curry with mint leaves", "usedFor": ["Chicken Curry Thali"] },
+    { "url": "https://images.unsplash.com/photo-1633383718081-22ac93e3db65", "alt": "Black bowl filled with rice and vegetables", "usedFor": ["Curd Rice Bowl", "Tiffin"] },
+    { "url": "https://images.unsplash.com/photo-1601050690597-df0568f70950", "alt": "Golden fried samosas on a wooden tray", "usedFor": ["Samosa Chaat"] },
+    { "url": "https://images.unsplash.com/photo-1585032226651-759b368d7246", "alt": "Stir-fried noodles with vegetables", "usedFor": ["Veg Hakka Noodles"] },
+    { "url": "https://images.unsplash.com/photo-1758979690131-11e2aa0b142b", "alt": "Chicken stir-fry with noodles and vegetables", "usedFor": ["Chicken Noodles"] },
+    { "url": "https://images.unsplash.com/photo-1465014925804-7b9ede58d0d7", "alt": "Sunny-side up egg with bread", "usedFor": ["Egg Bhurji Pav", "StudyFuel"] },
+    { "url": "https://images.unsplash.com/photo-1695297516740-6f9ceff51404", "alt": "Plate of food with cups of tea", "usedFor": ["Masala Chai and Bun Maska", "StudyFuel"] },
+    { "url": "https://images.unsplash.com/photo-1728910156510-77488f19b152", "alt": "Table filled with many types of food", "usedFor": ["SplitBite header"] },
+    { "url": "https://images.unsplash.com/photo-1682862279256-b2a9e4f3d22c", "alt": "Table filled with many types of food", "usedFor": ["StudyFuel group study"] },
+    { "url": "https://images.unsplash.com/photo-1779231127187-fe90c5d669c9", "alt": "Men at a food stall under bright lights", "usedFor": ["Landing secondary image"] },
+    { "url": "https://images.unsplash.com/photo-1786227905994-235e1799292e", "alt": "Traditional Kerala meal with fried fish and side dishes", "usedFor": ["Tiffin header"] },
+    { "url": "https://images.unsplash.com/photo-1694141251673-1758913ade48", "alt": "Three bowls filled with rice and meat", "usedFor": ["Tiffin provider"] },
+    { "url": "https://images.unsplash.com/photo-1680359871322-aabe6b33eff5", "alt": "Green tray topped with different types of food", "usedFor": ["Tiffin provider"] }
+  ]
+}

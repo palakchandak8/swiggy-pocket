@@ -1,0 +1,34 @@
+{
+  "_note": "ILLUSTRATIVE ONLY. These numbers are invented to demonstrate the admin dashboard layout. They are not research results, not Swiggy data and not forecasts. Replace with real pilot data.",
+  "label": "Illustrative KPIs, not real data",
+  "headline": [
+    { "id": "budgetAdherence", "label": "Orders within stated budget", "value": 96, "unit": "%", "target": 95, "definition": "Share of POCKET orders where total payable was at or below the budget entered by the student. Should be 100 percent by design for recommended meals." },
+    { "id": "repeatRate", "label": "Weekly repeat ordering", "value": 41, "unit": "%", "target": 45, "definition": "Share of students who place at least 2 POCKET orders in a week." },
+    { "id": "tiffinRetention", "label": "Tiffin month 2 retention", "value": 68, "unit": "%", "target": 70, "definition": "Share of monthly subscribers who renew for a second month." },
+    { "id": "splitCompletion", "label": "SplitBite completion", "value": 74, "unit": "%", "target": 80, "definition": "Share of started group orders where every participant paid and the order was placed." },
+    { "id": "avgOrderValue", "label": "Average order value", "value": 118, "unit": "INR", "target": 120, "definition": "Mean total payable per meal order, excluding tiffin subscriptions." }
+  ],
+  "weekly": {
+    "labels": ["W1", "W2", "W3", "W4", "W5", "W6", "W7", "W8"],
+    "mealOrders": [120, 168, 214, 260, 301, 338, 362, 395],
+    "tiffinSubscribers": [14, 22, 31, 38, 47, 55, 60, 68],
+    "splitOrders": [18, 31, 44, 57, 66, 79, 88, 97]
+  },
+  "mix": [
+    { "label": "Pocket AI Meals", "share": 52 },
+    { "label": "Pocket Tiffin", "share": 24 },
+    { "label": "SplitBite", "share": 18 },
+    { "label": "StudyFuel", "share": 6 }
+  ],
+  "budgetBands": [
+    { "band": "Under 80", "orders": 142 },
+    { "band": "80 to 119", "orders": 188 },
+    { "band": "120 to 159", "orders": 121 },
+    { "band": "160 and above", "orders": 44 }
+  ],
+  "unpaidHandling": [
+    { "label": "Paid after reminder", "share": 54 },
+    { "label": "Covered by host", "share": 31 },
+    { "label": "Removed from order", "share": 15 }
+  ]
+}

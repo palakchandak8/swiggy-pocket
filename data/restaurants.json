@@ -1,0 +1,13 @@
+{
+  "_note": "MOCK DATA. Fictional restaurants near a fictional campus. Fees are illustrative estimates, not real Swiggy fees. Taxes and packaging charges are not modelled.",
+  "restaurants": [
+    { "id": "r1", "name": "Dosa Junction", "cuisine": "South Indian", "rating": 4.3, "etaMin": 25, "deliveryFee": 25, "freeDeliveryAbove": 199, "minOrder": 80 },
+    { "id": "r2", "name": "Dum and Co. Biryani", "cuisine": "Biryani", "rating": 4.2, "etaMin": 35, "deliveryFee": 30, "freeDeliveryAbove": 299, "minOrder": 149 },
+    { "id": "r3", "name": "Roll Mantra", "cuisine": "Rolls and wraps", "rating": 4.1, "etaMin": 22, "deliveryFee": 20, "freeDeliveryAbove": 199, "minOrder": 79 },
+    { "id": "r4", "name": "Thali Ghar", "cuisine": "North Indian thali", "rating": 4.4, "etaMin": 30, "deliveryFee": 25, "freeDeliveryAbove": 249, "minOrder": 99 },
+    { "id": "r5", "name": "Chaat Corner", "cuisine": "Street snacks", "rating": 4.0, "etaMin": 18, "deliveryFee": 15, "freeDeliveryAbove": 149, "minOrder": 60 },
+    { "id": "r6", "name": "Noodle Box", "cuisine": "Indo-Chinese", "rating": 3.9, "etaMin": 30, "deliveryFee": 30, "freeDeliveryAbove": 249, "minOrder": 119 },
+    { "id": "r7", "name": "Morning Table", "cuisine": "Breakfast and cafe", "rating": 4.2, "etaMin": 20, "deliveryFee": 20, "freeDeliveryAbove": 179, "minOrder": 70 },
+    { "id": "r8", "name": "Home Plate Mess", "cuisine": "Home style meals", "rating": 4.0, "etaMin": 25, "deliveryFee": 10, "freeDeliveryAbove": 149, "minOrder": 60 }
+  ]
+}

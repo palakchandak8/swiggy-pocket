@@ -1,0 +1,580 @@
+{
+  "_note": "MOCK DATA. Fictional providers and illustrative prices. Monthly plans carry an assumed 5 percent discount over weekly pricing. All of this needs validation with real local tiffin providers.",
+  "providers": [
+    {
+      "id": "tf1",
+      "name": "Annapurna Home Tiffin",
+      "area": "Near Campus Gate 2",
+      "rating": 4.4,
+      "diet": "veg",
+      "speciality": "Home style North Indian",
+      "perMeal": 60,
+      "image": "https://images.unsplash.com/photo-1680359871322-aabe6b33eff5",
+      "menu": {
+        "Mon": {
+          "lunch": "Roti, dal tadka, aloo gobi, rice",
+          "dinner": "Roti, paneer bhurji, dal"
+        },
+        "Tue": {
+          "lunch": "Roti, rajma, jeera rice, salad",
+          "dinner": "Roti, lauki sabzi, dal, rice"
+        },
+        "Wed": {
+          "lunch": "Roti, kadhi, bhindi, rice",
+          "dinner": "Roti, matar paneer, rice"
+        },
+        "Thu": {
+          "lunch": "Roti, chole, rice, curd",
+          "dinner": "Roti, aloo methi, dal"
+        },
+        "Fri": {
+          "lunch": "Roti, mix veg, dal fry, rice",
+          "dinner": "Khichdi, kadhi, papad"
+        },
+        "Sat": {
+          "lunch": "Veg pulao, raita, sweet",
+          "dinner": "Roti, seasonal sabzi, dal"
+        }
+      },
+      "deliveryIncluded": true,
+      "slotsOffered": [
+        "lunch",
+        "dinner"
+      ],
+      "cutoff": "Order changes by 8:00 PM the previous day",
+      "pausePolicy": {
+        "weekly": 2,
+        "monthly": 6,
+        "note": "Paused days are added to the end date. Mock policy, to be agreed with each provider."
+      },
+      "plans": [
+        {
+          "id": "weekly-lunch",
+          "label": "Weekly lunch",
+          "cycle": "weekly",
+          "slot": "lunch",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 360,
+          "effectivePerMeal": 60
+        },
+        {
+          "id": "weekly-dinner",
+          "label": "Weekly dinner",
+          "cycle": "weekly",
+          "slot": "dinner",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 360,
+          "effectivePerMeal": 60
+        },
+        {
+          "id": "weekly-both",
+          "label": "Weekly lunch and dinner",
+          "cycle": "weekly",
+          "slot": "both",
+          "days": 6,
+          "mealsPerDay": 2,
+          "meals": 12,
+          "price": 720,
+          "effectivePerMeal": 60
+        },
+        {
+          "id": "monthly-lunch",
+          "label": "Monthly lunch",
+          "cycle": "monthly",
+          "slot": "lunch",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1482,
+          "effectivePerMeal": 57
+        },
+        {
+          "id": "monthly-dinner",
+          "label": "Monthly dinner",
+          "cycle": "monthly",
+          "slot": "dinner",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1482,
+          "effectivePerMeal": 57
+        },
+        {
+          "id": "monthly-both",
+          "label": "Monthly lunch and dinner",
+          "cycle": "monthly",
+          "slot": "both",
+          "days": 26,
+          "mealsPerDay": 2,
+          "meals": 52,
+          "price": 2964,
+          "effectivePerMeal": 57
+        }
+      ]
+    },
+    {
+      "id": "tf2",
+      "name": "Maa Ki Rasoi Mess",
+      "area": "Hostel Road",
+      "rating": 4.1,
+      "diet": "veg-nonveg",
+      "speciality": "Mess style meals, non-veg on Thursday and Sunday",
+      "perMeal": 65,
+      "image": "https://images.unsplash.com/photo-1694141251673-1758913ade48",
+      "menu": {
+        "Mon": {
+          "lunch": "Roti, dal, cabbage sabzi, rice",
+          "dinner": "Roti, dal, mix veg"
+        },
+        "Tue": {
+          "lunch": "Roti, sambar rice, poriyal",
+          "dinner": "Roti, egg curry (veg option: paneer)"
+        },
+        "Wed": {
+          "lunch": "Roti, dal, paneer sabzi, rice",
+          "dinner": "Roti, dal, bhindi"
+        },
+        "Thu": {
+          "lunch": "Chicken curry, rice, roti (veg option: paneer)",
+          "dinner": "Roti, dal, seasonal sabzi"
+        },
+        "Fri": {
+          "lunch": "Roti, chana masala, rice",
+          "dinner": "Roti, kadhi, rice"
+        },
+        "Sat": {
+          "lunch": "Roti, dal, aloo jeera, rice",
+          "dinner": "Veg biryani, raita"
+        }
+      },
+      "deliveryIncluded": true,
+      "slotsOffered": [
+        "lunch",
+        "dinner"
+      ],
+      "cutoff": "Order changes by 8:00 PM the previous day",
+      "pausePolicy": {
+        "weekly": 2,
+        "monthly": 6,
+        "note": "Paused days are added to the end date. Mock policy, to be agreed with each provider."
+      },
+      "plans": [
+        {
+          "id": "weekly-lunch",
+          "label": "Weekly lunch",
+          "cycle": "weekly",
+          "slot": "lunch",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 390,
+          "effectivePerMeal": 65
+        },
+        {
+          "id": "weekly-dinner",
+          "label": "Weekly dinner",
+          "cycle": "weekly",
+          "slot": "dinner",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 390,
+          "effectivePerMeal": 65
+        },
+        {
+          "id": "weekly-both",
+          "label": "Weekly lunch and dinner",
+          "cycle": "weekly",
+          "slot": "both",
+          "days": 6,
+          "mealsPerDay": 2,
+          "meals": 12,
+          "price": 780,
+          "effectivePerMeal": 65
+        },
+        {
+          "id": "monthly-lunch",
+          "label": "Monthly lunch",
+          "cycle": "monthly",
+          "slot": "lunch",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1606,
+          "effectivePerMeal": 61.75
+        },
+        {
+          "id": "monthly-dinner",
+          "label": "Monthly dinner",
+          "cycle": "monthly",
+          "slot": "dinner",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1606,
+          "effectivePerMeal": 61.75
+        },
+        {
+          "id": "monthly-both",
+          "label": "Monthly lunch and dinner",
+          "cycle": "monthly",
+          "slot": "both",
+          "days": 26,
+          "mealsPerDay": 2,
+          "meals": 52,
+          "price": 3211,
+          "effectivePerMeal": 61.75
+        }
+      ]
+    },
+    {
+      "id": "tf3",
+      "name": "FitBox Student Meals",
+      "area": "Library Circle",
+      "rating": 4.5,
+      "diet": "veg-egg",
+      "speciality": "Higher protein meals with dal, paneer, sprouts and eggs",
+      "perMeal": 85,
+      "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe",
+      "menu": {
+        "Mon": {
+          "lunch": "Brown rice, moong dal, paneer tikka, salad",
+          "dinner": "Roti, paneer bhurji, dal"
+        },
+        "Tue": {
+          "lunch": "Roti, chole, sprouts salad",
+          "dinner": "Dal khichdi, curd, salad"
+        },
+        "Wed": {
+          "lunch": "Quinoa pulao, raita, dal",
+          "dinner": "Roti, egg curry, salad"
+        },
+        "Thu": {
+          "lunch": "Roti, egg bhurji, dal, salad",
+          "dinner": "Roti, tofu stir fry, dal"
+        },
+        "Fri": {
+          "lunch": "Brown rice, rajma, curd",
+          "dinner": "Roti, besan chilla, curd"
+        },
+        "Sat": {
+          "lunch": "Roti, soya chunks curry, salad",
+          "dinner": "Roti, mix veg, dal"
+        }
+      },
+      "deliveryIncluded": true,
+      "slotsOffered": [
+        "lunch",
+        "dinner"
+      ],
+      "cutoff": "Order changes by 8:00 PM the previous day",
+      "pausePolicy": {
+        "weekly": 2,
+        "monthly": 6,
+        "note": "Paused days are added to the end date. Mock policy, to be agreed with each provider."
+      },
+      "plans": [
+        {
+          "id": "weekly-lunch",
+          "label": "Weekly lunch",
+          "cycle": "weekly",
+          "slot": "lunch",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 510,
+          "effectivePerMeal": 85
+        },
+        {
+          "id": "weekly-dinner",
+          "label": "Weekly dinner",
+          "cycle": "weekly",
+          "slot": "dinner",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 510,
+          "effectivePerMeal": 85
+        },
+        {
+          "id": "weekly-both",
+          "label": "Weekly lunch and dinner",
+          "cycle": "weekly",
+          "slot": "both",
+          "days": 6,
+          "mealsPerDay": 2,
+          "meals": 12,
+          "price": 1020,
+          "effectivePerMeal": 85
+        },
+        {
+          "id": "monthly-lunch",
+          "label": "Monthly lunch",
+          "cycle": "monthly",
+          "slot": "lunch",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 2100,
+          "effectivePerMeal": 80.75
+        },
+        {
+          "id": "monthly-dinner",
+          "label": "Monthly dinner",
+          "cycle": "monthly",
+          "slot": "dinner",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 2100,
+          "effectivePerMeal": 80.75
+        },
+        {
+          "id": "monthly-both",
+          "label": "Monthly lunch and dinner",
+          "cycle": "monthly",
+          "slot": "both",
+          "days": 26,
+          "mealsPerDay": 2,
+          "meals": 52,
+          "price": 4199,
+          "effectivePerMeal": 80.75
+        }
+      ]
+    },
+    {
+      "id": "tf4",
+      "name": "Gujju Thali Tiffin",
+      "area": "Market Square",
+      "rating": 4.3,
+      "diet": "veg",
+      "speciality": "Gujarati thali with dal, kadhi and sweet",
+      "perMeal": 70,
+      "image": "https://images.unsplash.com/photo-1633383718081-22ac93e3db65",
+      "menu": {
+        "Mon": {
+          "lunch": "Rotli, dal, undhiyu style sabzi, rice",
+          "dinner": "Bhakri, dal, sabzi"
+        },
+        "Tue": {
+          "lunch": "Rotli, kadhi, bhindi, khichdi",
+          "dinner": "Rotli, dal, lauki sabzi"
+        },
+        "Wed": {
+          "lunch": "Rotli, dal, ringan bharta, rice",
+          "dinner": "Khichdi, kadhi, papad"
+        },
+        "Thu": {
+          "lunch": "Rotli, kadhi, aloo sabzi, rice",
+          "dinner": "Rotli, dal, seasonal sabzi"
+        },
+        "Fri": {
+          "lunch": "Rotli, dal, tindora, rice, sweet",
+          "dinner": "Rotli, dal, paneer sabzi"
+        },
+        "Sat": {
+          "lunch": "Thepla, chaas, sabzi",
+          "dinner": "Dal dhokli"
+        }
+      },
+      "deliveryIncluded": true,
+      "slotsOffered": [
+        "lunch",
+        "dinner"
+      ],
+      "cutoff": "Order changes by 8:00 PM the previous day",
+      "pausePolicy": {
+        "weekly": 2,
+        "monthly": 6,
+        "note": "Paused days are added to the end date. Mock policy, to be agreed with each provider."
+      },
+      "plans": [
+        {
+          "id": "weekly-lunch",
+          "label": "Weekly lunch",
+          "cycle": "weekly",
+          "slot": "lunch",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 420,
+          "effectivePerMeal": 70
+        },
+        {
+          "id": "weekly-dinner",
+          "label": "Weekly dinner",
+          "cycle": "weekly",
+          "slot": "dinner",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 420,
+          "effectivePerMeal": 70
+        },
+        {
+          "id": "weekly-both",
+          "label": "Weekly lunch and dinner",
+          "cycle": "weekly",
+          "slot": "both",
+          "days": 6,
+          "mealsPerDay": 2,
+          "meals": 12,
+          "price": 840,
+          "effectivePerMeal": 70
+        },
+        {
+          "id": "monthly-lunch",
+          "label": "Monthly lunch",
+          "cycle": "monthly",
+          "slot": "lunch",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1729,
+          "effectivePerMeal": 66.5
+        },
+        {
+          "id": "monthly-dinner",
+          "label": "Monthly dinner",
+          "cycle": "monthly",
+          "slot": "dinner",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1729,
+          "effectivePerMeal": 66.5
+        },
+        {
+          "id": "monthly-both",
+          "label": "Monthly lunch and dinner",
+          "cycle": "monthly",
+          "slot": "both",
+          "days": 26,
+          "mealsPerDay": 2,
+          "meals": 52,
+          "price": 3458,
+          "effectivePerMeal": 66.5
+        }
+      ]
+    },
+    {
+      "id": "tf5",
+      "name": "South Plate Tiffin",
+      "area": "Behind Engineering Block",
+      "rating": 4,
+      "diet": "veg",
+      "speciality": "Rice meals with sambar, rasam and poriyal",
+      "perMeal": 55,
+      "image": "https://images.unsplash.com/photo-1786227905994-235e1799292e",
+      "menu": {
+        "Mon": {
+          "lunch": "Rice, sambar, poriyal, curd",
+          "dinner": "Idli, sambar, chutney"
+        },
+        "Tue": {
+          "lunch": "Lemon rice, coconut chutney, curd",
+          "dinner": "Dosa, chutney, sambar"
+        },
+        "Wed": {
+          "lunch": "Rice, rasam, kootu, papad",
+          "dinner": "Pongal, sambar"
+        },
+        "Thu": {
+          "lunch": "Tamarind rice, raita",
+          "dinner": "Uttapam, chutney"
+        },
+        "Fri": {
+          "lunch": "Rice, sambar, beans poriyal, curd",
+          "dinner": "Idli, podi, sambar"
+        },
+        "Sat": {
+          "lunch": "Curd rice, pickle, vada",
+          "dinner": "Rava upma, chutney"
+        }
+      },
+      "deliveryIncluded": true,
+      "slotsOffered": [
+        "lunch",
+        "dinner"
+      ],
+      "cutoff": "Order changes by 8:00 PM the previous day",
+      "pausePolicy": {
+        "weekly": 2,
+        "monthly": 6,
+        "note": "Paused days are added to the end date. Mock policy, to be agreed with each provider."
+      },
+      "plans": [
+        {
+          "id": "weekly-lunch",
+          "label": "Weekly lunch",
+          "cycle": "weekly",
+          "slot": "lunch",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 330,
+          "effectivePerMeal": 55
+        },
+        {
+          "id": "weekly-dinner",
+          "label": "Weekly dinner",
+          "cycle": "weekly",
+          "slot": "dinner",
+          "days": 6,
+          "mealsPerDay": 1,
+          "meals": 6,
+          "price": 330,
+          "effectivePerMeal": 55
+        },
+        {
+          "id": "weekly-both",
+          "label": "Weekly lunch and dinner",
+          "cycle": "weekly",
+          "slot": "both",
+          "days": 6,
+          "mealsPerDay": 2,
+          "meals": 12,
+          "price": 660,
+          "effectivePerMeal": 55
+        },
+        {
+          "id": "monthly-lunch",
+          "label": "Monthly lunch",
+          "cycle": "monthly",
+          "slot": "lunch",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1359,
+          "effectivePerMeal": 52.25
+        },
+        {
+          "id": "monthly-dinner",
+          "label": "Monthly dinner",
+          "cycle": "monthly",
+          "slot": "dinner",
+          "days": 26,
+          "mealsPerDay": 1,
+          "meals": 26,
+          "price": 1359,
+          "effectivePerMeal": 52.25
+        },
+        {
+          "id": "monthly-both",
+          "label": "Monthly lunch and dinner",
+          "cycle": "monthly",
+          "slot": "both",
+          "days": 26,
+          "mealsPerDay": 2,
+          "meals": 52,
+          "price": 2717,
+          "effectivePerMeal": 52.25
+        }
+      ]
+    }
+  ]
+}

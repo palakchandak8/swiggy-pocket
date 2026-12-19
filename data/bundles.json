@@ -1,0 +1,11 @@
+{
+  "_note": "MOCK DATA. StudyFuel bundles reference menu item ids. Bundle price is the sum of item prices at the same restaurant, so it is never discounted by the app. Any merchant funded bundle discount is a hypothesis to validate.",
+  "bundles": [
+    { "id": "b1", "name": "Exam Night Focus", "occasion": "exam", "restaurantId": "r7", "blurb": "Light, steady energy for a late revision session. No heavy meal to make you sleepy.", "itemIds": ["m702", "m704", "m705"], "serves": 1, "image": "https://images.unsplash.com/photo-1695297516740-6f9ceff51404" },
+    { "id": "b2", "name": "Exam Morning Plate", "occasion": "exam", "restaurantId": "r8", "blurb": "A proper breakfast before a paper: paratha with curd and a chai.", "itemIds": ["m802", "m705"], "serves": 1, "image": null },
+    { "id": "b3", "name": "Hackathon Hour 20", "occasion": "hackathon", "restaurantId": "r6", "blurb": "Shareable dry snacks and noodles for a team still coding at midnight.", "itemIds": ["m604", "m601", "m601"], "serves": 3, "image": "https://images.unsplash.com/photo-1585032226651-759b368d7246" },
+    { "id": "b4", "name": "Hackathon Biryani Pack", "occasion": "hackathon", "restaurantId": "r2", "blurb": "Two biryanis and an egg biryani for a team of three that wants one real meal.", "itemIds": ["m201", "m201", "m203"], "serves": 3, "image": "https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a" },
+    { "id": "b5", "name": "Project Deadline Combo", "occasion": "project", "restaurantId": "r3", "blurb": "Handheld rolls you can eat with one hand while the other keeps typing.", "itemIds": ["m301", "m304", "m704"], "serves": 1, "image": null },
+    { "id": "b6", "name": "Group Study Chaat Table", "occasion": "group", "restaurantId": "r5", "blurb": "A snack spread for a four person study group. Pair it with SplitBite.", "itemIds": ["m501", "m501", "m503", "m504"], "serves": 4, "image": "https://images.unsplash.com/photo-1682862279256-b2a9e4f3d22c" }
+  ]
+}
