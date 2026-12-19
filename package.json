@@ -1,0 +1,27 @@
+{
+  "name": "swiggy-pocket",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Swiggy POCKET: a budget-first food concept for Indian college students. Hackathon prototype with simulated payments and mock data.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "install:all": "npm install && npm install --prefix frontend",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm run dev:api\" \"npm run dev:web\"",
+    "dev:api": "node backend/src/server.js",
+    "dev:web": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "start": "node backend/src/server.js",
+    "smoke": "node tests/smoke-deployed.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
